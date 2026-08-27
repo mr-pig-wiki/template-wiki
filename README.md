@@ -27,9 +27,6 @@ and publishes it under an assigned route.
    Hugo opens a local preview, normally at <http://localhost:1313/>.
 
 5. Commit and push the content repository.
-6. Send Lincoln and Jay the repository URL and publishing branch. They
-   currently operate the shared host repository, add content repositories as
-   submodules, configure routes, and publish the unified site.
 
 ## Repository structure
 
