@@ -1,0 +1,21 @@
+name: Validate content wiki
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: peaceiris/actions-hugo@v3
+        with:
+          hugo-version: "0.147.7"
+          extended: true
+      - run: hugo --gc --minify --cacheDir "${{ runner.temp }}/hugo_cache"

@@ -1,0 +1,57 @@
+:root {
+  color-scheme: light dark;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+}
+
+body {
+  margin: 0;
+}
+
+.site-header {
+  align-items: center;
+  border-bottom: 1px solid color-mix(in srgb, currentColor 20%, transparent);
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem max(1.25rem, calc((100vw - 840px) / 2));
+}
+
+.site-header a {
+  color: inherit;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.site-header span,
+.breadcrumb {
+  opacity: 0.65;
+}
+
+main {
+  margin: 0 auto;
+  max-width: 840px;
+  padding: 3rem 1.25rem 6rem;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.2;
+}
+
+img {
+  height: auto;
+  max-width: 100%;
+}
+
+code {
+  background: color-mix(in srgb, currentColor 10%, transparent);
+  border-radius: 0.25rem;
+  padding: 0.1rem 0.3rem;
+}
+
+pre {
+  overflow-x: auto;
+  padding: 1rem;
+}
+

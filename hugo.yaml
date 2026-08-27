@@ -1,0 +1,14 @@
+baseURL: http://localhost:1313/
+locale: en-US
+title: Example MR PIG Content Wiki
+disableKinds:
+  - taxonomy
+  - term
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
+
+params:
+  description: Local preview for an MR PIG content repository.
